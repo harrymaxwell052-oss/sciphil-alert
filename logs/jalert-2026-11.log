@@ -1,0 +1,31 @@
+2026-11-28 10:40:54,959 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 10:40:54,961 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (0 articles from 0 reports)
+2026-11-28 10:56:58,483 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 10:56:58,499 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (0 articles from 0 reports)
+2026-11-28 11:18:02,393 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 11:18:02,443 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (0 articles from 0 reports)
+2026-11-28 11:21:04,856 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 11:21:04,907 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (0 articles from 0 reports)
+2026-11-28 11:40:36,666 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 11:40:36,720 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (0 articles from 0 reports)
+2026-11-28 11:40:36,782 INFO    === 科哲文献雷达 run for 2026-11-28 ===
+2026-11-28 11:40:36,782 INFO    lookback window: 30 day(s) (no previous run recorded)
+2026-11-28 11:40:36,782 INFO    fetching 8 journals from rss,crossref with 8 workers (since 2026-10-29)
+2026-11-28 11:40:36,782 INFO    The British Journal for the Philosophy of Science rss       skipped (no feed configured)
+2026-11-28 11:40:36,783 INFO    Philosophy of Science                        rss       skipped (no feed configured)
+2026-11-28 11:40:36,783 INFO    Synthese                                     rss       skipped (no feed configured)
+2026-11-28 11:40:36,783 INFO    Studies in History and Philosophy of Science rss       skipped (no feed configured)
+2026-11-28 11:40:36,783 INFO    Philosophy & Technology                      rss       skipped (no feed configured)
+2026-11-28 11:40:37,478 INFO    自然辩证法研究                                      rss         20 items  (0.7s)
+2026-11-28 11:40:37,483 INFO    科学技术哲学研究                                     rss         20 items  (0.7s)
+2026-11-28 11:40:37,497 INFO    自然辩证法通讯                                      rss         20 items  (0.7s)
+2026-11-28 11:40:40,847 WARNING Studies in History and Philosophy of Science crossref  FAILED after 4.1s: https://api.crossref.org/journals/0039-3681/works?filter=from-pub-date%3A2026-10-29%2Ctype%3Ajournal-article&rows=200&sort=published&order=desc&mailto=journal-a
+2026-11-28 11:40:40,986 WARNING The British Journal for the Philosophy of Science crossref  FAILED after 4.2s: https://api.crossref.org/journals/0007-0882/works?filter=from-pub-date%3A2026-10-29%2Ctype%3Ajournal-article&rows=200&sort=published&order=desc&mailto=journal-a
+2026-11-28 11:40:46,898 INFO    Synthese                                     crossref     0 items  (10.1s)
+2026-11-28 11:40:54,875 INFO    Philosophy of Science                        crossref     4 items  (18.1s)
+2026-11-28 11:40:58,237 INFO    Philosophy & Technology                      crossref    25 items  (21.5s)
+2026-11-28 11:40:58,242 INFO    fetched 89 unique items (2 source calls failed)
+2026-11-28 11:40:58,482 INFO    retained 89/89 items; keywords assign topics only
+2026-11-28 11:40:58,489 INFO    new items: 89 (已存在 0)
+2026-11-28 11:40:58,492 INFO    report written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/reports/2026-11-28.md
+2026-11-28 11:40:58,664 INFO    cards page written: /Users/zenp/.codex/.chatgpt-projects/g-p-6afbb9f43a5c8191bfcbffb4f3d1bc0a/sciphil-alert/docs/index.html (89 articles from 1 reports)
